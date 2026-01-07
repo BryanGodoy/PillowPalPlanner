@@ -1,3 +1,25 @@
+# -------------------------------------------------------------------
+# PILLOW PAL PLANNER: CUSTOM ADDITIONS (FIREBASE, KEYS, BUILD ARTIFACTS)
+# -------------------------------------------------------------------
+# Las claves sensibles de la aplicación y el backend NO DEBEN SUBIRSE.
+
+# 1. Archivos de Entorno (donde pondrás las claves API)
+.env
+.env.*
+
+# 2. Archivos de Configuración Nativa de Firebase (Contienen tus claves de proyecto)
+# Estos archivos se descargan de la consola de Firebase.
+/android/app/google-services.json
+/ios/GoogleService-Info.plist
+
+# 3. Directorios de Build Generados (Demasiado grandes e innecesarios)
+/android/build
+/android/app/build
+/ios/build
+/ios/Pods
+# -------------------------------------------------------------------
+
+
 # OSX
 #
 .DS_Store
@@ -40,6 +62,7 @@ local.properties
 node_modules/
 npm-debug.log
 yarn-error.log
+/ios/Podfile.lock # Aseguramos que la dependencia de Pods esté ignorada
 
 # fastlane
 #

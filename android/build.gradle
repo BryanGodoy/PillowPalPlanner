@@ -15,6 +15,10 @@ buildscript {
         classpath("com.android.tools.build:gradle")
         classpath("com.facebook.react:react-native-gradle-plugin")
         classpath("org.jetbrains.kotlin:kotlin-gradle-plugin")
+        
+        // AÑADE ESTA LÍNEA CRÍTICA para que Gradle reconozca Firebase
+        // Usamos la versión 4.4.1 porque es más compatible con versiones RN no-Expo:
+        classpath 'com.google.gms:google-services:4.4.1'
     }
 }
 
